@@ -40,14 +40,14 @@ export default function AboutPage() {
 
       {/* Team */}
       <section className="bg-[#f6f7fb] py-24">
-        <div className="mx-auto max-w-5xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <Reveal className="text-center">
             <span className="text-sm font-semibold uppercase tracking-wider text-[#3055CF]">The Board</span>
             <h2 className="mt-3 font-display text-4xl font-extrabold tracking-tight text-[#16163F] sm:text-5xl">
               Meet the Board
             </h2>
           </Reveal>
-          <div className="mx-auto mt-14 grid max-w-6xl gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 flex flex-wrap justify-center gap-8 lg:gap-5">
             {TEAM.map((m, i) => (
               <motion.div
                 key={m.name}
@@ -56,7 +56,7 @@ export default function AboutPage() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: i * 0.12 }}
                 whileHover={{ y: -8 }}
-                className="overflow-hidden rounded-3xl border border-white bg-white p-8 text-center shadow-[0_25px_70px_-40px_rgba(48,85,207,0.5)]"
+                className="w-full overflow-hidden rounded-3xl border border-white bg-white p-8 text-center sm:w-[calc(50%_-_1rem)] lg:w-[calc(20%_-_1rem)] lg:px-3 xl:px-6 shadow-[0_25px_70px_-40px_rgba(48,85,207,0.5)]"
               >
                 <div className="mx-auto h-28 w-28 overflow-hidden rounded-full bg-gradient-to-br from-[#116DFF]/15 to-[#3055CF]/15 ring-4 ring-[#3055CF]/10">
                   <img src={m.photo} alt={m.name} className="h-full w-full object-cover" />
